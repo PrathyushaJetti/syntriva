@@ -1,0 +1,22 @@
+[2026-02-05 10:04:57] [INFO] IP: 49.205.249.94 - Checking for duplicate email {"email":"testbnb8@gmail.com"}
+[2026-02-05 10:05:02] [INFO] IP: 49.205.249.94 - Adding email to Google Sheets {"email":"testbnb8@gmail.com"}
+[2026-02-05 10:05:05] [INFO] IP: 49.205.249.94 - Successfully added to Google Sheets {"email":"testbnb8@gmail.com"}
+[2026-02-05 10:05:05] [INFO] IP: 49.205.249.94 - Sending confirmation email to user {"email":"testbnb8@gmail.com"}
+[2026-02-05 10:05:12] [INFO] IP: 49.205.249.94 - Sending notification to admin 
+[2026-02-05 10:05:13] [INFO] IP: 49.205.249.94 - Successfully subscribed! Check your email for confirmation. {"email":"testbnb8@gmail.com","subscribed_at":"2026-02-05 10:05:13","emails_sent":{"user":true,"admin":true}}
+[2026-02-05 10:09:36] [INFO] IP: 49.205.249.94 - Checking for duplicate email {"email":"testbnb8@gmail.com"}
+[2026-02-05 10:09:39] [ERROR] IP: 49.205.249.94 - You are already subscribed to our newsletter! 
+[2026-02-05 10:09:51] [INFO] IP: 49.205.249.94 - Checking for duplicate email {"email":"prathyusha5@gmail.com"}
+[2026-02-05 10:09:55] [INFO] IP: 49.205.249.94 - Adding email to Google Sheets {"email":"prathyusha5@gmail.com"}
+[2026-02-05 10:10:00] [INFO] IP: 49.205.249.94 - Successfully added to Google Sheets {"email":"prathyusha5@gmail.com"}
+[2026-02-05 10:10:00] [INFO] IP: 49.205.249.94 - Sending confirmation email to user {"email":"prathyusha5@gmail.com"}
+[2026-02-05 10:10:07] [INFO] IP: 49.205.249.94 - Sending notification to admin 
+[2026-02-05 10:10:08] [INFO] IP: 49.205.249.94 - Successfully subscribed! Check your email for confirmation. {"email":"prathyusha5@gmail.com","subscribed_at":"2026-02-05 10:10:08","emails_sent":{"user":true,"admin":true}}
+[2026-02-05 12:23:54] [INFO] IP: 49.205.249.94 - Checking for duplicate email {"email":"testbnb8@gmail.com"}
+[2026-02-05 12:23:59] [ERROR] IP: 49.205.249.94 - You are already subscribed to our newsletter! 
+[2026-02-05 12:24:11] [INFO] IP: 49.205.249.94 - Checking for duplicate email {"email":"jettiprathyusha2000@gmail.com"}
+[2026-02-05 12:24:15] [INFO] IP: 49.205.249.94 - Adding email to Google Sheets {"email":"jettiprathyusha2000@gmail.com"}
+[2026-02-05 12:24:19] [INFO] IP: 49.205.249.94 - Successfully added to Google Sheets {"email":"jettiprathyusha2000@gmail.com"}
+[2026-02-05 12:24:19] [INFO] IP: 49.205.249.94 - Sending confirmation email to user {"email":"jettiprathyusha2000@gmail.com"}
+[2026-02-05 12:24:24] [INFO] IP: 49.205.249.94 - Sending notification to admin 
+[2026-02-05 12:24:25] [INFO] IP: 49.205.249.94 - Successfully subscribed! Check your email for confirmation. {"email":"jettiprathyusha2000@gmail.com","subscribed_at":"2026-02-05 12:24:25","emails_sent":{"user":true,"admin":true}}

@@ -1,0 +1,24 @@
+RewriteEngine On
+
+# ────────────────────────────────────────
+# 1. Force HTTPS + www (single redirect)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\.syntriva\.in$ [NC]
+RewriteRule ^ https://www.syntriva.in%{REQUEST_URI} [R=301,L]
+
+# ────────────────────────────────────────
+# 2. Remove index.php from URL
+RewriteCond %{THE_REQUEST} \s/+index\.php [NC]
+RewriteRule ^index\.php$ / [R=301,L]
+
+# ────────────────────────────────────────
+# 3. Default homepage → index.php
+DirectoryIndex index.php index.html
+
+# ────────────────────────────────────────
+# 4. Custom 404 page
+ErrorDocument 404 /404.html
+
+# ────────────────────────────────────────
+# 5. Disable directory listing
+Options -Indexes
